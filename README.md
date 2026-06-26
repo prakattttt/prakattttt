@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on [Blog Application](https://github.com/prakattttt/Blog-Application.git)<br>🌱 I’m currently learning **Full Stack Web Development using MERN Stack<br>📫 How to reach me **prakat.dhakall64@gmail.com<br>⚡ Fun fact **I think i get along with people very nicely
+🔭 I’m currently working on [Blog Application](https://github.com/prakattttt/Blog-Application.git)<br>🌱 I’m currently learning **Full Stack Web Development using MERN Stack<br>📫 How to reach me **prakat.dhakall64@gmail.com<br>
 
 
 ## 🌐 Socials:
